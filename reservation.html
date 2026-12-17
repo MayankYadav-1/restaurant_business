@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations | The Olive Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+    <img
+        src="images/olive-table-logo.webp"
+        alt="The Olive Table Restaurant and Bar logo"
+        width="72"
+        height="72">
+</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="reservation.html" class="nav-button">Reserve a Table</a>
+    </nav>
+    <div class="scroll-progress" id="scrollProgress"></div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">BOOK YOUR EXPERIENCE</p>
+            <h1>Reserve Your Table.</h1>
+            <p class="hero-description">
+                We look forward to welcoming you.
+            </p>
+        </div>
+        <img src="images/watermark.png"
+             alt="The Olive Table logo watermark"
+             class="hero-watermark"
+             width="520">
+    </section>
+
+    <section class="reservation">
+
+        <div class="section-heading">
+            <p class="section-label">PLAN YOUR VISIT</p>
+            <h2>Make a Reservation</h2>
+            <p>Complete the form to send a reservation enquiry.</p>
+        </div>
+
+        <form class="reservation-form" id="reservation-form">
+
+            <div class="form-group">
+                <label for="customer-name">Full Name</label>
+                <input type="text" id="customer-name"
+                       name="customer-name"
+                       placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-email">Email Address</label>
+                <input type="email" id="customer-email"
+                       name="customer-email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="customer-phone">Phone Number</label>
+                <input type="tel" id="customer-phone"
+                       name="customer-phone"
+                       placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reservation-date">Reservation Date</label>
+                <input type="date" id="reservation-date"
+                       name="reservation-date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reservation-time">Preferred Time</label>
+                <select id="reservation-time"
+                        name="reservation-time" required>
+                    <option value="">Select a time</option>
+                    <option>12:00 PM</option>
+                    <option>1:00 PM</option>
+                    <option>2:00 PM</option>
+                    <option>6:00 PM</option>
+                    <option>7:00 PM</option>
+                    <option>8:00 PM</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests" name="guests" required>
+                    <option value="">Select guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                </select>
+            </div>
+
+            <div class="form-group full-width">
+                <label for="special-request">
+                    Special Requests (Optional)
+                </label>
+                <textarea id="special-request"
+                          name="special-request"
+                          rows="4"
+                          placeholder="Any special requirements?"></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">
+                Submit Reservation Request
+            </button>
+
+            <p id="reservation-message"
+               class="form-message"
+               aria-live="polite"></p>
+
+        </form>
+
+        <p class="demo-note">
+            Demonstration form: requests are not yet sent or stored.
+        </p>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>THE OLIVE TABLE</h2>
+            <p>Fresh ingredients, thoughtful cooking and memorable dining experiences.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-links">
+            <h3>Information</h3>
+            <a href="reservation.html">Reservations</a>
+            <a href="contact.html">Location & Hours</a>
+        </div>
+        <div class="footer-social">
+            <h3>Follow Us</h3>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© <span class="current-year">2026</span> The Olive Table. All Rights Reserved.</p>
+        <p>Website Concept Designed by <strong>AnMay Digital</strong></p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

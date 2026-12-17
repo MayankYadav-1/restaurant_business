@@ -23,6 +23,17 @@ body {
     overflow-x: hidden;
     max-width: 100%;
 }
+.scroll-progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 4px; /* Thickness of the line */
+    width: 0%;
+    background: linear-gradient(90deg, #f6b162, #eab308); /* Orange to gold gradient */
+    border-radius: 0 2px 2px 0;
+    transition: width 0.1s ease-out;
+}
+
 
 h1, h2, h3, h4 {
     font-family: 'Playfair Display', serif;
